@@ -1,3 +1,6 @@
+# Status
+- Project closed in December 2026: never deployed, no new feature, no new eval, no new ADR. The rules below are kept as they were written; some name things that were never built (the WordPress write tool, the MCP adapter, `agent/loop.py`, `docs/SPEC.md`, the production VM).
+
 # Commands
 - Install: `uv sync`
 - Tests: `uv run pytest -q` | single: `uv run pytest <path> -q --tb=short`
