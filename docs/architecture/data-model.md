@@ -1,5 +1,7 @@
 # Data model
 
+> **Project closed in December 2026.** This page is kept as it was on 2026-11-16. Wherever it says "planned" or "later", read "never built"; the stack was never deployed. See the [README](../../README.md).
+
 Postgres is the system's single source of truth. This document lists the tables that exist, the payload formats stored in them, and the tables planned for later weeks. Schema changes go through numbered SQL migrations (see [conventions](../development/conventions.md)).
 
 ## Current schema

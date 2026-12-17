@@ -1,5 +1,7 @@
 # Runbook
 
+> **Project closed in December 2026.** The stack was never deployed: the production procedures on this page, and the scripts in `deploy/`, were never run on a real VM. Only the local `dev` profile was used. See the [README](../../README.md).
+
 This page lists operational procedures for a running stack. Each one follows the same pattern: symptoms, then diagnosis commands, then fix. Commands are run from the repository root on the host. Background on the queue semantics is in [ADR-0004](../adr/0004-runtime-foundation.md); variables are described in the [configuration reference](configuration.md).
 
 ## Reading logs

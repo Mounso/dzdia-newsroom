@@ -1,5 +1,7 @@
 # Deployment
 
+> **Project closed in December 2026.** The stack was never deployed: the production procedures on this page, and the scripts in `deploy/`, were never run on a real VM. Only the local `dev` profile was used. See the [README](../../README.md).
+
 This page explains how to run the full stack with Docker Compose, locally (profile `dev`) and in production (profile `prod`, on the Oracle Cloud VM), and how to deploy, roll back and back up. The design is recorded in [ADR-0004](../adr/0004-runtime-foundation.md) (services and hosting), [ADR-0006](../adr/0006-docker-image-and-compose.md) (image, profiles, migrations, secrets) and [ADR-0007](../adr/0007-production-host-on-oracle-cloud.md) (production host, deployment, backups). Every variable is described in the [configuration reference](configuration.md).
 
 ## Services and profiles

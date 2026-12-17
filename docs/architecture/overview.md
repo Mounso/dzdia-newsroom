@@ -1,6 +1,8 @@
 # Architecture overview
 
-This document explains how Dzdia Newsroom Engine is built today, why it is built that way, and where it is heading. It is the entry point to the architecture documentation; deep dives live next to it and every significant decision has an [ADR](../adr/README.md).
+> **Project closed in December 2026.** This page is kept as it was on 2026-11-16. Wherever it says "planned" or "later", read "never built"; the stack was never deployed and no journalist used it. See the [README](../../README.md).
+
+This document explains how Dzdia Newsroom Engine is built and why it is built that way. It is the entry point to the architecture documentation; deep dives live next to it and every significant decision has an [ADR](../adr/README.md).
 
 - [Job queue](job-queue.md): delivery guarantees, leases, fencing, retries.
 - [Data model](data-model.md): tables, payloads and retention.
@@ -168,33 +170,7 @@ These rules hold across the codebase. Some are enforced today; the others are co
 
 ## Target architecture
 
-The modules below are planned in the product spec; an ADR is written for the decisions that are hard to reverse.
-
-```mermaid
-flowchart TB
-    subgraph adapters["Adapters"]
-        telegram["channels/telegram"]
-        mcp["mcp/server (week 5)"]
-    end
-    subgraph orchestration["Orchestration"]
-        flows["flows/: article flow, briefing flow (workflows)"]
-        agent["agent/loop: /veille research agent (hand-written loop)"]
-        workflow["domain/workflow: approval state machine"]
-    end
-    subgraph capabilities["Capabilities"]
-        llm["llm/: providers, structured output with retry, prompt versions, cost logging"]
-        tools["tools/: web extract (SSRF guard), media, transcription, search, WordPress"]
-        rag["rag/: archive sync, chunking, hybrid search, RRF, reranking"]
-    end
-    queue["worker/queue + Postgres"]
-
-    telegram --> queue --> flows
-    mcp --> tools
-    flows --> llm & tools & rag & workflow
-    agent --> llm & tools & rag
-```
-
-Design questions to settle before week 2 are listed in the [design review](../reviews/2026-10-28-design-review.md#4-architecture-assessment): idempotency of external side effects, worker concurrency, where the LLM client lives, and the workflow state store.
+The modules that were planned and never built (briefing flow, research agent, approval workflow, WordPress tool, RAG, MCP server) are listed in the [README](../../README.md#paths-not-taken). Their diagram is in the Git history of this file.
 
 ## Key decisions
 

@@ -1,5 +1,7 @@
 # Security
 
+> **Project closed in December 2026.** This page is kept as it was on 2026-11-16. Wherever it says "planned" or "later", read "never built"; the stack was never deployed. See the [README](../../README.md).
+
 This document describes what the system protects, from whom, and how. It covers the code that exists today and states the constraints that planned modules must respect. Gaps found during review are listed at the end with their tracking id from the [design review](../reviews/2026-10-28-design-review.md).
 
 ## Assets
