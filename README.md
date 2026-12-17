@@ -81,3 +81,7 @@ Prepared and not done: the deployment on a VM, the pilot with journalists, the e
 Designed and directed with an AI coding agent, Claude Code. I set the scope, chose among the options at each step, took the decisions the ADRs record, labeled the elements by hand and decided what the results allow me to claim. The agent wrote the code and the tests and drafted the documents, under those decisions. In the ADRs, "author" means the author of the decision.
 
 Article snapshots and raw model outputs are copyrighted or derived from copyrighted text: they stay in `evals/.data/`, outside Git and outside Docker images. The pages under [`docs/`](docs/README.md) are kept as they were on 2026-11-16.
+
+## License
+
+The code and the documentation are under the [MIT License](LICENSE). The article titles and links in the evaluation datasets belong to their publishers and are not covered by it.
