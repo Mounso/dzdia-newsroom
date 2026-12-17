@@ -1,10 +1,12 @@
 # Documentation
 
+> **Project closed in December 2026.** These pages are kept as they were on 2026-11-16: the stack was never deployed, and what they call "planned" was never built. Start with the [README](../README.md).
+
 Documentation of Dzdia Newsroom Engine, organized by what you want to do. Start with the [architecture overview](architecture/overview.md) if you are new to the project.
 
 ## Understand the system
 
-- [Architecture overview](architecture/overview.md): context, containers, request lifecycle, code organization, invariants, target architecture.
+- [Architecture overview](architecture/overview.md): context, containers, request lifecycle, code organization, invariants.
 - [Job queue](architecture/job-queue.md): delivery guarantees, leases, heartbeat, fencing tokens, retries, shutdown.
 - [Data model](architecture/data-model.md): tables, indexes, job payloads, retention, planned tables.
 - [Security](architecture/security.md): assets, trust boundaries, threats and mitigations, known gaps.
@@ -35,4 +37,4 @@ Documentation of Dzdia Newsroom Engine, organized by what you want to do. Start 
 
 ## Plan
 
-- [Roadmap](roadmap.md): weekly plan and next steps.
+- [Roadmap](roadmap.md): closed; what was done of the plan, in a few lines.
